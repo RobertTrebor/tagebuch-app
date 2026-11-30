@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="de" data-version="2026-11-30-7748d994">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy"
+      content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' blob: data:; media-src blob:; connect-src https://api.github.com; worker-src 'self'; manifest-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#6f4fa0">
+<title>Tagebuch</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="stylesheet" href="style.css?v=2026-11-30-7748d994">
+</head>
+<body>
+<div id="app"><p class="laden">Tagebuch wird geladen …</p></div>
+<nav id="leiste" hidden>
+  <a href="#/tag" data-nav="tag"><span class="ico">☀︎</span>Heute</a>
+  <a href="#/monat" data-nav="monat"><span class="ico">▦</span>Kalender</a>
+  <a href="#/neu" data-nav="neu" class="plus"><span class="ico">＋</span>Neu</a>
+  <a href="#/medis" data-nav="medis"><span class="ico">℞</span>Medis</a>
+  <a href="#/mehr" data-nav="mehr"><span class="ico">⋯</span>Mehr</a>
+</nav>
+<div id="toast" role="status" aria-live="polite"></div>
+<script type="module" src="app.js?v=2026-11-30-7748d994"></script>
+</body>
+</html>
