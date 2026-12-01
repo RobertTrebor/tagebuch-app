@@ -51,10 +51,10 @@ code { font-size: .9em; background: var(--akzent-weich); padding: 1px 4px; borde
 .eintrag .zeit { font-variant-numeric: tabular-nums; color: var(--leise); font-size: .85rem; }
 .eintrag .quelle { font-size: .7rem; font-weight: 600; text-transform: uppercase; letter-spacing: .06em;
   background: var(--akzent-weich); color: var(--akzent-tief); padding: 2px 7px; border-radius: 999px; }
-.q-timeline .quelle, .q-anrufe .quelle { background: #e4edf7; color: #35618c; }
+.q-timeline .quelle, .q-anrufe .quelle, .q-swarm .quelle { background: #e4edf7; color: #35618c; }
 .q-fotos .quelle { background: #f7ecdb; color: #93662a; }
 @media (prefers-color-scheme: dark) {
-  .q-timeline .quelle, .q-anrufe .quelle { background: #203044; color: #8fb8e6; }
+  .q-timeline .quelle, .q-anrufe .quelle, .q-swarm .quelle { background: #203044; color: #8fb8e6; }
   .q-fotos .quelle { background: #3a2f1c; color: #e0b877; }
 }
 .eintrag .titel { font-family: var(--serif); font-size: 1.08rem; }
