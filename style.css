@@ -118,6 +118,7 @@ button { font: inherit; }
 .mitknopf { display: flex; gap: 6px; align-items: center; }
 .mitknopf input { flex: 1; }
 .knopf.datei { width: 100%; margin-top: 10px; color: var(--akzent); }
+.breit { width: 100%; }
 .hinweis { font-size: .85rem; color: var(--leise); margin: 8px 0; }
 .medzeile { padding: 10px 0; border-top: 1px solid var(--linie); }
 .medzeile:first-child { border-top: 0; padding-top: 4px; }
