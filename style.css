@@ -119,10 +119,20 @@ button { font: inherit; }
 .mitknopf input { flex: 1; }
 .knopf.datei { width: 100%; margin-top: 10px; color: var(--akzent); }
 .hinweis { font-size: .85rem; color: var(--leise); margin: 8px 0; }
-.medzeile { display: grid; grid-template-columns: 1fr 1.2fr 30px; gap: 6px; align-items: center; margin: 6px 0; }
+.medzeile { padding: 10px 0; border-top: 1px solid var(--linie); }
+.medzeile:first-child { border-top: 0; padding-top: 4px; }
+.medzeile .oben { display: flex; align-items: center; gap: 8px; margin-bottom: 6px; }
 .medzeile input { margin: 0 !important; }
+.formular .medzeile input.name { flex: 1; min-width: 0; font-weight: 600; }
+.formular .medzeile input.angabe { font-variant-numeric: tabular-nums; }
 .medzeile.vorschlag input { border-style: dashed !important; }
+.medzeile .marke { flex: none; font-size: .66rem; font-weight: 700; text-transform: uppercase; letter-spacing: .05em;
+  padding: 3px 7px; border-radius: 6px; background: var(--akzent-weich); color: var(--akzent-tief); }
 .medzeile .weg { background: var(--linie); color: var(--text); }
+details.hinweis summary { cursor: pointer; color: var(--akzent); font-weight: 600; }
+.schema { display: grid; grid-template-columns: auto 1fr; gap: 4px 10px; margin: 8px 0 4px; align-items: baseline; }
+.schema dt { white-space: nowrap; }
+.schema dd { margin: 0; }
 
 /* Kalender */
 .kalender .wt, .kalender .raster { display: grid; grid-template-columns: repeat(7, 1fr); gap: 4px; text-align: center; }
