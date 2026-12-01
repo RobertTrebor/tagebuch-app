@@ -71,6 +71,8 @@ details summary { cursor: pointer; color: var(--leise); padding: 4px 0; }
 .medien .bild img { width: 100%; height: 100%; object-fit: cover; display: block; }
 .medien .bild.kaputt { background: repeating-linear-gradient(45deg, var(--linie) 0 6px, transparent 6px 12px); }
 .medien audio { grid-column: 1 / -1; width: 100%; }
+.q-timeline .medien { grid-template-columns: 1fr; }
+.q-timeline .medien .bild { aspect-ratio: 8 / 5; }
 .medien.bearb .foto { position: relative; }
 .medien.bearb .weg { position: absolute; top: 4px; right: 4px; }
 .vollbild { position: fixed; inset: 0; background: rgba(0, 0, 0, .92); z-index: 50; display: grid; place-items: center; }
