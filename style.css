@@ -100,8 +100,9 @@ button { font: inherit; }
 .haupt:active, .knopf:active { transform: scale(.98); }
 .leise { background: none; border: 0; color: var(--leise); cursor: pointer; padding: 8px; text-decoration: underline; font-size: .9rem; }
 .chip { min-height: 32px; padding: 4px 10px; font-size: .85rem; font-weight: 500; margin: 4px 4px 0 0; }
-.schnell { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin: 4px 0 6px; }
-.schnell .knopf { padding: 8px 6px; font-size: .9rem; }
+.schnell { display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px; margin: 4px 0 6px; }
+.schnell .knopf { padding: 8px 6px; font-size: .9rem; white-space: nowrap; }
+@media (min-width: 380px) { .schnell { grid-template-columns: repeat(4, auto); justify-content: stretch; } }
 .jahre { display: flex; flex-wrap: wrap; gap: 8px; }
 .jahre .knopf { min-height: 38px; padding: 6px 12px; }
 .weg { width: 30px; height: 30px; border-radius: 50%; border: 0; background: rgba(0, 0, 0, .55); color: #fff; font-size: 18px; line-height: 1; cursor: pointer; flex: none; }
