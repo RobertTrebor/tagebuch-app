@@ -100,9 +100,22 @@ button { font: inherit; }
 .haupt:active, .knopf:active { transform: scale(.98); }
 .leise { background: none; border: 0; color: var(--leise); cursor: pointer; padding: 8px; text-decoration: underline; font-size: .9rem; }
 .chip { min-height: 32px; padding: 4px 10px; font-size: .85rem; font-weight: 500; margin: 4px 4px 0 0; }
-.schnell { display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px; margin: 4px 0 6px; }
-.schnell .knopf { padding: 8px 6px; font-size: .9rem; white-space: nowrap; }
-@media (min-width: 380px) { .schnell { grid-template-columns: repeat(4, auto); justify-content: stretch; } }
+.schnell { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; margin: 4px 0 6px; }
+.schnell .knopf { position: relative; height: 56px; padding: 0; border-radius: 16px; color: var(--akzent); }
+.ico-svg { width: 28px; height: 28px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.schnell .ok { position: absolute; top: 7px; right: calc(50% - 23px); width: 9px; height: 9px; border-radius: 50%;
+  background: var(--gruen); box-shadow: 0 0 0 2px var(--flaeche); }
+
+/* Einklappbare Karten */
+details.klapp > summary { list-style: none; display: flex; align-items: center; gap: 8px; flex-wrap: wrap;
+  cursor: pointer; color: inherit; padding: 0; -webkit-user-select: none; user-select: none; }
+details.klapp > summary::-webkit-details-marker { display: none; }
+details.klapp > summary h2 { margin: 2px 0; }
+details.klapp[open] > summary { margin-bottom: 6px; }
+details.klapp:not([open]) > summary { margin-bottom: 0; }
+.klapp-pfeil { width: 18px; height: 18px; margin-left: auto; flex: none; align-self: center; fill: none; stroke: var(--blass);
+  stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; transition: transform .15s; }
+details.klapp:not([open]) > summary .klapp-pfeil { transform: rotate(-90deg); }
 .jahre { display: flex; flex-wrap: wrap; gap: 8px; }
 .jahre .knopf { min-height: 38px; padding: 6px 12px; }
 .weg { width: 30px; height: 30px; border-radius: 50%; border: 0; background: rgba(0, 0, 0, .55); color: #fff; font-size: 18px; line-height: 1; cursor: pointer; flex: none; }

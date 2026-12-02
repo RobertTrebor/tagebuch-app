@@ -1,6 +1,6 @@
 // Service-Worker: hält nur die App selbst (HTML/JS/CSS/Icons) offline vor.
 // Anfragen an api.github.com laufen nie hierüber.
-const VERSION = "2026-12-02-783efca4";
+const VERSION = "2026-12-02-864aa636";
 const DATEIEN = ["./", "index.html", "app.js", "style.css", "manifest.webmanifest", "icon.svg", "icon-192.png", "icon-512.png"];
 
 self.addEventListener("install", (e) => {
